@@ -1,0 +1,54 @@
+#game-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+table {
+    border: 2px solid black;
+    border-collapse: collapse;
+    margin: auto;
+}
+
+td {
+    height: 80px;
+    border: 2px solid black;
+    width: 80px;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    transition: .3s ease-in;
+}
+
+td:hover {
+    background: #ff96ad;
+    box-shadow: 0 0 5px #ff96ad, 0 0 25px #ff96ad, 0 0 50px #ff96ad, 0 0 200px #ff96ad;
+}
+
+header {
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+div.container {
+    text-align: center;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
+
+.X {
+    color: darkblue;
+    font-size: 36px;
+}
+
+.O {
+    color: blue;
+    font-size: 36px;
+}
